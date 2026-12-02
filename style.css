@@ -1,7 +1,7 @@
 /* 基础设置：白底深色字，居中，宽度限制 */
 body {
     background-color: #ffffff;
-    color: #333333;
+    color: #000000;
     max-width: 700px;
     margin: 0 auto; /* 让内容居中 */
     padding: 20px;
@@ -11,7 +11,7 @@ body {
 
 /* 标题颜色 */
 h1 {
-    color: #0056b3; /* 这里是你第一步要改的颜色，现在是深蓝色 */
+    color: #0000ff; /* 这里是你第一步要改的颜色，现在是深蓝色 */
 }
 
 /* 列表间距 */
